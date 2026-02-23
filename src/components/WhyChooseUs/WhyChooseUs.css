@@ -1,0 +1,150 @@
+.why-choose-us-section {
+    padding: 6rem 5%;
+    background-color: #fdfdfd;
+    /* Light background to match theme */
+    position: relative;
+}
+
+.why-choose-us-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.why-choose-us-header {
+    text-align: left;
+    margin-bottom: 4rem;
+}
+
+.why-choose-us-badge {
+    color: #4a6c8e;
+    /* Subdued blue-grey for badge */
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.why-choose-us-title {
+    color: var(--color-navy);
+    /* Keeping the navy theme */
+    font-size: 3rem;
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    line-height: 1.2;
+    max-width: 800px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+}
+
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-right: 1rem;
+}
+
+.feature-icon-wrapper {
+    color: var(--color-navy);
+    /* Keeping the navy theme for icons */
+    margin-bottom: 1.5rem;
+}
+
+.feature-title {
+    font-size: 1.35rem;
+    color: var(--color-navy);
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.feature-description {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.feature-link-btn {
+    background: transparent;
+    border: none;
+    color: var(--color-navy);
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    transition: transform 0.2s ease;
+}
+
+.feature-link-btn:hover {
+    transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+    .why-choose-us-section {
+        padding: 4rem 5%;
+    }
+
+    .why-choose-us-title {
+        font-size: 2.25rem;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.5rem;
+
+        /* Smaller gap */
+    }
+
+    .feature-card {
+        padding: 1rem 0.5rem;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        border: 1px solid var(--color-navy);
+        background-color: var(--color-white);
+        height: 100%;
+    }
+
+    .feature-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .feature-icon-wrapper {
+        margin-bottom: 0.5rem;
+    }
+
+    /* Scale icon smaller */
+    .feature-icon-wrapper svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .feature-title {
+        font-size: 0.9rem;
+        /* Much smaller title */
+        line-height: 1.2;
+        margin-bottom: 0.5rem;
+    }
+
+    .feature-description {
+        font-size: 0.75rem;
+        /* Much smaller description */
+        line-height: 1.4;
+        margin-bottom: 0.5rem;
+    }
+
+    /* Hide the link arrow to save space if needed, or scale it */
+    .feature-link-btn {
+        font-size: 0.8rem;
+    }
+}
